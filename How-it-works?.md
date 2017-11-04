@@ -10,7 +10,7 @@ The [TranspiledActionScript.com](https://transpiledactionscript.com/) website wi
 
 **GitHub Repository** 
 
-The [TranspiledActionScript](https://github.com/piotrzarzycki21/TranspiledActionScript) repository will store not only the source code of the provided examples, but also all articles not restricted to patrons in the form of [Wiki](https://github.com/piotrzarzycki21/TranspiledActionScript/wiki) pages. The idea of how the repository is going to work as well as the release process is described in [README](https://github.com/piotrzarzycki21/TranspiledActionScript/blob/master/README.md) file. 
+The [TranspiledActionScript](https://github.com/piotrzarzycki21/TranspiledActionScript) repository will store not only the source code of the provided examples, but also all articles not restricted to patrons in the form of [Wiki](https://github.com/piotrzarzycki21/TranspiledActionScript/wiki/How-it-works%3F) pages. The idea of how the repository is going to work as well as the release process is described in [README](https://github.com/piotrzarzycki21/TranspiledActionScript/blob/master/README.md) file. 
 
 **I have a question related to Apache Royale. Where should I ask it?**
 
