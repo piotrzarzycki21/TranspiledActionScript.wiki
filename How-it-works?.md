@@ -14,7 +14,7 @@ The [TranspiledActionScript](https://github.com/piotrzarzycki21/TranspiledAction
 
 **I have a question related to Apache Royale. Where should I ask it?**
 
-The best place to ask questions is Apache Royale™ [dev](http://apache-royale-development.20373.n8.nabble.com/) or [users](http://apache-royale-users.20374.n8.nabble.com/) mailing lists. However, I will also be happy to answer to any issues raised in the [GitHub repository](https://github.com/piotrzarzycki21/TranspiledActionScript/issues) or in the comments section under Patreon articles.
+The best place to ask questions is Apache Royale™ [development](http://apache-royale-development.20373.n8.nabble.com/) or [users](http://apache-royale-users.20374.n8.nabble.com/) mailing lists. However, I will also be happy to answer to any issues raised in the [GitHub repository](https://github.com/piotrzarzycki21/TranspiledActionScript/issues) or in the comments section under Patreon articles.
 
 I hope you will enjoy this place and find the answers you seek, 
 
