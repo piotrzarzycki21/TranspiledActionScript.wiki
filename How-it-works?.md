@@ -1,4 +1,4 @@
-In this article, I would like to present my idea of helping you with your first steps in [Apache Royale™](http://royale.apache.org/) (FlexJS) framework. Basically, I will provide brief information, tutorials and updates from the community area using [Patreon](https://www.patreon.com/piotrzarzycki/), [GitHub](https://github.com/piotrzarzycki21/TranspiledActionScript) and [TranspiledActionscript.com](https://transpiledactionscript.com/) website.
+In this article, I would like to present my idea of helping you with your first steps in [Apache Royale™](http://royale.apache.org/) framework. Basically, I will provide brief information, tutorials and updates from the community area using [Patreon](https://www.patreon.com/piotrzarzycki/), [GitHub](https://github.com/piotrzarzycki21/TranspiledActionScript) and [TranspiledActionscript.com](https://transpiledactionscript.com/) website.
 
 **Patreon**
 
